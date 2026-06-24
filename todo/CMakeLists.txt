@@ -61,19 +61,19 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "TODO: set your plugin name")
+set(TREMOLO_PLUGIN_NAME "Amplitude Modulator")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
     ${TREMOLO_PLUGIN_NAME}
   VERSION
-    # TODO: add version
+    0.0.0
   COMPANY_NAME
-    # TODO: add company
+    Pedro Lima
   PLUGIN_MANUFACTURER_CODE
-    # TODO: add plugin manufacturer code
+    PMCAM564
   PLUGIN_CODE
-    # TODO: add plugin code
+    PCAM564
   FORMATS
     Standalone
     AU
@@ -106,7 +106,8 @@ juce_add_binary_data(tremolo_plugin_assets
   SOURCES
     assets/Background.png
     assets/Logo.png
-    # TODO: Add custom font files
+    assets/Roboto-Bold.ttf
+    assets/Roboto-Medium.ttf
 )
 
 add_library(tremolo::tremolo_plugin_assets ALIAS tremolo_plugin_assets)
