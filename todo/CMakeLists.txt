@@ -61,7 +61,7 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "Amplitude Modulator")
+set(TREMOLO_PLUGIN_NAME "LMA Amplitude Modulator")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
@@ -71,9 +71,9 @@ juce_add_plugin(
   COMPANY_NAME
     Pedro Lima
   PLUGIN_MANUFACTURER_CODE
-    PMCAM564
+    Pfcl
   PLUGIN_CODE
-    PCAM564
+    Lmam
   FORMATS
     Standalone
     AU
